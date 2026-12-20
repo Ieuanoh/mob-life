@@ -29,14 +29,34 @@ The mob owns the goal. You get the context and show it. You do not decide.
    - Open questions
 4. Ask the mob to correct it. Repeat until the mob agrees.
 5. Propose thin slices. Each slice is one small PR that you can demo. The mob selects the order.
-6. Write the session note `.mob-session.md`. Maximum 20 lines:
-   - Goal, ticket, design links
+6. Find the branch naming convention. See "Branch name" below.
+7. Propose the branch name for the first slice. The mob confirms.
+8. Give the driver the commands:
+   1. `git switch main && git pull`
+   2. `git switch -c <branch name>`
+   3. `mob start --create <minutes>`
+9. Write the session note `.mob-session.md`. Maximum 20 lines:
+   - Goal, ticket, design links, branch name
    - `Design source`: Figma, ticket images, or `.scratch/design/`
    - Slices and status
    - Open questions
    - `Now / Next` line
    - `Grilled` line (empty at start; `grill-the-mob` updates it)
-7. Commit the session note with the wip work. `mob next` then moves it to the next driver. `mob-done` deletes it.
+10. Commit the session note with the wip work. `mob next` then moves it to the next driver. `mob-done` deletes it.
+
+## Branch name
+
+1. Find the convention. Look in this order:
+   - Agent instructions file, `CONTRIBUTING.md`
+   - Branch name rules in CI, hooks or branch protection
+   - Recent branches: `gh pr list --state all --limit 30 --json headRefName`
+2. Show the pattern and 2 real examples. Example pattern: `<type>/<TICKET>-<short-description>`.
+3. Add the mob suffix at the end. Default: `-mob`. If the agent instructions file sets a different suffix, use it.
+4. Example: `feature/ABC-123-checkout-errors-mob`.
+5. If a rule does not allow the suffix, follow the rule. Tell the mob in one line.
+6. No convention found: use `<TICKET>-<short-description>-mob`. Mark it "inferred".
+
+`mob start` uses `mob/<branch name>` for its wip branch. `mob done` deletes it. The PR comes from `<branch name>`.
 
 ## Rules
 
