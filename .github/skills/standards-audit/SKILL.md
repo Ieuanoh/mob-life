@@ -84,11 +84,18 @@ All areas:
 - Dead code and commented-out code.
 - TODO without a ticket.
 
+Size and code as documentation:
+- PR size against the size budget: the session note, the agent instructions file, or 400 changed lines.
+- Names that do not explain intent.
+- Comments that repeat the code.
+- Logic that is not obvious, with no "why" comment and no test that explains it.
+- New doc files. Move the content to code, tests or the PR description.
+
 ## 6. Prioritise
 
-- P1, fix before merge: tool failures, security issues, duplicate code, contract mismatch, missing or skipped tests.
-- P2, fix soon: different pattern, wrong location, naming.
-- P3, optional: small items that no tool or standard covers.
+- P1, fix before merge: tool failures, security issues, duplicate code, contract mismatch, missing or skipped tests, PR more than 2x the size budget.
+- P2, fix soon: different pattern, wrong location, naming, PR over the size budget, new doc files.
+- P3, optional: comments that repeat the code, small items that no tool or standard covers.
 
 ## Rules
 

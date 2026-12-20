@@ -16,25 +16,26 @@ Merge fast. Polish later, in small follow-up PRs. Do not block the merge for pol
 
 1. Run the `standards-audit` skill on this branch.
 2. Fix all P1 issues. P2 and P3: the mob decides. Fix now, or put them in the polish list.
-3. Ask: "What did we correct the agent on more than once?"
-4. Propose changes to the agent instructions file:
+3. PR over the size budget? Propose a split: what merges now, what moves to the next slice. The mob decides.
+4. Ask: "What did we correct the agent on more than once?"
+5. Propose changes to the agent instructions file:
    - Maximum 3 new lines. One line each.
    - Lines that are now wrong. Remove them.
-5. Change the file only when the mob approves. Keep it short: fewer than 60 lines.
-6. Ask: "Which areas need more polish? Who wants each one?" An owner is optional.
-7. Write the PR description. Use the layout below.
-8. If the polish list is not empty, propose one follow-up ticket (twg) that links to the PR. Make it only when the mob approves.
-9. Delete the session note `.mob-session.md` and any scratch files.
-10. Give the driver the commands:
+6. Change the file only when the mob approves. Keep it short: fewer than 60 lines.
+7. Ask: "Which areas need more polish? Who wants each one?" An owner is optional.
+8. Write the PR description. Use the layout below.
+9. If the polish list is not empty, propose one follow-up ticket (twg) that links to the PR. Make it only when the mob approves.
+10. Delete the session note `.mob-session.md` and any scratch files.
+11. Give the driver the commands:
     1. `mob done` (changes are staged, not committed)
     2. `git commit` (add a `Co-authored-by:` line for each mob member, if the team uses them)
     3. `git push`
     4. `gh pr create` with the PR description
-11. The driver runs each command, or approves it.
+12. The driver runs each command, or approves it.
 
 ## PR description layout
 
-The PR is the record of the session. Keep each item to one line where possible.
+The PR is the record of the session. Keep it under 25 lines. Do not repeat what the code and tests show.
 
 ```
 ## What and why
@@ -75,6 +76,7 @@ Grilled: <topics understood> · Gaps fixed: <n>
 
 - Do not push or open a PR without approval.
 - Do not write session records as files in the repo. The PR is the record.
+- Code is the documentation. Do not add doc files.
 
 ## Reply format
 

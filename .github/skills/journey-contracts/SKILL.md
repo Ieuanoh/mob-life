@@ -58,6 +58,8 @@ Order: contract, mocks, UI behind a flag, tests. Stop at each checkpoint. The mo
 ## Rules
 
 - Never skip Pact tests.
+- Code is the documentation. Use names that explain intent. Name tests for the behaviour. Comment only to explain why. Do not add doc files.
+- Diff passes the size budget? Stop at the next green point. Propose a split.
 
 ## Reply format
 

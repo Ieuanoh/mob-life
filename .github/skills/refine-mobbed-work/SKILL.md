@@ -50,6 +50,8 @@ Ask: "Where do you want to start?" Then follow the developer.
 - Before you add code, search for existing code. Use it or extend it.
 - Keep the contract the same. If it must change, follow `backend-contracts`.
 - Keep the feature flag pattern the same.
+- Code is the documentation. Use names that explain intent. Name tests for the behaviour. Comment only to explain why. Do not add doc files.
+- Keep the PR inside the size budget: the agent instructions file, or 400 changed lines. Near the budget? Propose a split. Park the rest for a new PR.
 - Ideas outside the goal: add them to "Parked" in the draft PR. The developer decides: this PR, a new PR, or the polish list on the ticket.
 - If a change affects what the user sees or does, ask product or design before the PR is ready.
 - If the developer set a time box, tell them when it ends. Do not stop the work.

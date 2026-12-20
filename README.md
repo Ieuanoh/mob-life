@@ -4,14 +4,19 @@ Terse XP-style mobbing skills for agent-assisted teams.
 
 AI makes code cheap. Shared understanding is now the bottleneck. These skills keep the team in control of intent, and make sure the team can explain what it ships.
 
+## Principles
+
+- **Code is the documentation.** Names explain intent. Tests describe behaviour. Comments explain only "why". No doc files: the PR keeps the "why" of each change.
+- **Small, mergeable PRs.** One slice, one PR, merged within a day. Size budget: 400 changed lines by default (set your own in the agent instructions file). Unfinished journeys merge behind a flag.
+
 ## What this helps with
 
 - **The team owns the goal.** The agent gets context and asks. It does not decide.
 - **The team understands the code.** `grill-the-mob` questions the mob on what it built. Gaps become code fixes, not homework.
-- **Small, reviewable changes.** Thin slices, one PR each. Main stays green.
+- **PRs stay small.** Slices are sized to the budget. Each handover shows the size. The audit flags PRs over budget, and `mob-done` proposes a split.
 - **Merge fast, polish later.** The PR records the session. Polish goes to small follow-up PRs, reviewed by the mob.
 - **Built to the design.** Figma, or screenshots if no Figma tool. Design review and a walkthrough with real screenshots.
-- **No doc pile-up.** One temporary session note. The PR keeps the "why".
+- **No doc pile-up.** One temporary session note, deleted at `mob-done`. The audit flags new doc files.
 - **Instructions improve as you go.** Repeated corrections become one-line rules.
 
 ## Flow
