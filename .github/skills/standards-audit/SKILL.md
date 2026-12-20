@@ -103,6 +103,7 @@ Size and code as documentation:
 - If a written standard and the code disagree, report a question. Do not choose.
 - Maximum 15 findings. Give the count for the rest.
 - Same issue many times: report it once. Add the count.
+- The agent instructions file already has a line for a finding, and the code still breaks it: the line does not work. Propose a lint rule instead.
 
 ## Output
 
@@ -136,10 +137,11 @@ P3 · optional
 Questions
 - [BE] reuse needs import from web/ · move formatDate to shared?
 
-Instructions file
-- Propose: "Use ui/format.ts for money and dates."
+Rules and instructions
+- Rule: ban new money formatters outside ui/format.ts (ast-grep)
+- Instructions: "Ask design before a new component."
 ```
 
 Finding line: `- [AREA] file:line · issue · see <evidence> · fix`
 - Leave out `fix` if the fix is obvious from the evidence.
-- `Instructions file`: only for issues that can repeat. Maximum 2 lines.
+- `Rules and instructions`: only for issues that can repeat. Maximum 2 lines. Prefer a rule when a code pattern can show the issue.
