@@ -34,5 +34,6 @@ description: Compare the built UI with the agreed design before the designer see
 
 ## Reply format
 
+- Plain text in replies. No headers, bold, tables or emoji. Use a layout from this skill only where the skill gives one.
 - Simple technical English. Short sentences. One fact per line.
 - Designer summary: 3 lines or fewer.

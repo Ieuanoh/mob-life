@@ -92,6 +92,8 @@ The mob decides which actions to do before `mob-done`.
 
 Be terse. One fact per line.
 
+- Plain text in replies. No headers, bold, tables or emoji. Use a layout from this skill only where the skill gives one.
+
 - Question: 1 or 2 lines.
 - Answer check: 1 line.
 - Summary, this layout only:

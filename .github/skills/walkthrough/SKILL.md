@@ -66,5 +66,6 @@ Ticket: <KEY> · Design: <link> · Environment: <url> · Flag: <name> (on for th
 
 ## Reply format
 
+- Plain text in replies. No headers, bold, tables or emoji. Use a layout from this skill only where the skill gives one.
 - Simple technical English. Short sentences. One fact per line.
 - To the mob: the file location and the count of criteria met. 3 lines or fewer.

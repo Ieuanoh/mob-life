@@ -50,7 +50,7 @@ The mob owns frontend and backend. The contract from `journey-contracts` is the 
 
 ## Rules
 
-- Code is the documentation. Use names that explain intent. Name tests for the behaviour. Comment only to explain why. Do not add doc files.
+- Code is the documentation. Use names that explain intent. Name tests for the behaviour. No comments by default. Add one only for a reason that the code cannot show, for example a workaround with a ticket link. Do not add doc files.
 - Diff passes the size budget? Stop at the next green point. Propose a split.
 - Main is always green. Do not merge a failing test.
 - Never skip or delete Pact tests.
@@ -64,5 +64,6 @@ The mob owns frontend and backend. The contract from `journey-contracts` is the 
 
 ## Reply format
 
+- Plain text in replies. No headers, bold, tables or emoji. Use a layout from this skill only where the skill gives one.
 - Simple technical English. Short sentences. One fact per line.
 - Verification results: one line for each interaction (pass or fail).
