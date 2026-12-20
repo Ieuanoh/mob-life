@@ -7,8 +7,8 @@ description: Finish a slice or mob session. Run final checks, update the agent i
 
 ## Steps
 
-1. Run all checks for the area: unit, component and Pact tests, lint, typecheck.
-2. Fix the failures, or report them.
+1. Run the `standards-audit` skill on this branch.
+2. Fix all P1 issues. The mob decides on P2 and P3.
 3. Ask: "What did we correct the agent on more than once?"
 4. Propose changes to the agent instructions file:
    - Maximum 3 new lines. One line each.

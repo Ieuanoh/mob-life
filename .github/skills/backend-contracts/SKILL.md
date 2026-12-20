@@ -17,9 +17,10 @@ The mob owns frontend and backend. The contract from `journey-contracts` is the 
 
 1. Make one interaction pass at a time.
 2. Copy existing backend patterns: controllers, validation, errors, logging.
-3. Set up each provider state that the contract uses: success, empty, error.
-4. Run provider verification after each change.
-5. Continue until all interactions pass.
+3. Before you add a function, class or type, search the repo for one that already exists. Use it or extend it.
+4. Set up each provider state that the contract uses: success, empty, error.
+5. Run provider verification after each change.
+6. Continue until all interactions pass.
 
 ## 3. Contract changes
 

@@ -27,9 +27,10 @@ Order: contract, mocks, UI behind a flag, tests. Stop at each checkpoint. The mo
 2. Set the flag to off by default. Never hardcode it on.
 3. Build one design state at a time.
 4. Use the design system components and tokens. Ask before you make a new component.
-5. Figma (if available): read the layout, variables and mapped components for each state.
-6. Figma can generate code. Use it as a reference only. Do not paste it. Build with the repo's components and tokens.
-7. After each state, stop. Show the mob a local URL or screenshot.
+5. Before you add a function, hook, type or component, search the repo for one that already exists. Use it or extend it.
+6. Figma (if available): read the layout, variables and mapped components for each state.
+7. Figma can generate code. Use it as a reference only. Do not paste it. Build with the repo's components and tokens.
+8. After each state, stop. Show the mob a local URL or screenshot.
 
 ## 4. Tests
 
