@@ -36,7 +36,7 @@ No written standard for an area:
 
 1. Run lint, typecheck, format check and tests.
 2. Run them only for the affected packages. Use the repo's workspace tooling (for example Nx affected, Turborepo filters or workspace scripts).
-3. Tool results are facts. Report them first.
+3. Tool results are facts. Report them first. The repo's checks are the authority. If a repo check covers a rule, do not report it again as your own finding.
 4. If the formatter can fix an issue, do not list it. Say "run the formatter".
 
 ## 3. Reuse check
