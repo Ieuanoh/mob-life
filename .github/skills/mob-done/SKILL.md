@@ -5,6 +5,11 @@ description: Finish a slice or mob session. Run final checks, update the agent i
 
 # Mob done
 
+## Before you start
+
+- If `grill-the-mob` did not run for this slice, run it first.
+- Do the gap actions that the mob selected.
+
 ## Steps
 
 1. Run the `standards-audit` skill on this branch.
@@ -20,6 +25,7 @@ description: Finish a slice or mob session. Run final checks, update the agent i
    - Flag name. How to turn it on.
    - Tests: states and contracts.
    - Design review and product review results.
+   - Decisions from `grill-the-mob`, with reasons.
    - Deploy order.
    - Risks.
    - Next slices. The next `mob-start` reads this section.
