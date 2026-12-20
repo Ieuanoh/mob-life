@@ -37,7 +37,7 @@ Then show, in 8 lines or fewer:
 
 ## 2. Set up (new work only)
 
-1. Create a branch from main. Example: `polish/<ticket>-<area>`.
+1. Create a branch from main. Use the repo's branch convention (see `mob-start`). Add the suffix `-polish`. Example: `feature/ABC-123-error-states-polish`.
 2. Propose a draft PR with the layout below. Open it only when the developer approves.
 
 ## 3. Work
