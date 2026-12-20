@@ -18,20 +18,22 @@ Merge fast. Polish later, in small follow-up PRs. Do not block the merge for pol
 2. Fix all P1 issues. P2 and P3: the mob decides. Fix now, or put them in the polish list.
 3. PR over the size budget? Propose a split: what merges now, what moves to the next slice. The mob decides.
 4. Ask: "What did we correct the agent on more than once?"
-5. Propose changes to the agent instructions file:
-   - Maximum 3 new lines. One line each.
-   - Lines that are now wrong. Remove them.
-6. Change the file only when the mob approves. Keep it short: fewer than 60 lines.
-7. Ask: "Which areas need more polish? Who wants each one?" An owner is optional.
-8. Write the PR description. Use the layout below.
-9. If the polish list is not empty, propose one follow-up ticket (twg) that links to the PR. Make it only when the mob approves.
-10. Delete the session note `.mob-session.md` and any scratch files.
-11. Give the driver the commands:
+5. For each repeated correction, select one:
+   - A lint rule, if a code pattern can show the problem. Use the repo's rule tool (for example ast-grep). Add one bad and one good example as a rule test, if the repo has rule tests.
+   - One line in the agent instructions file, if no code pattern can show it.
+6. Instructions file lines that a lint rule now covers: remove them. Lines that are now wrong: remove them.
+7. Maximum 3 changes. Make them only when the mob approves. Keep the instructions file fewer than 60 lines.
+8. No rule tool in the repo? Propose the line now. Report in one line: "A rule tool would make this deterministic."
+9. Ask: "Which areas need more polish? Who wants each one?" An owner is optional.
+10. Write the PR description. Use the layout below.
+11. If the polish list is not empty, propose one follow-up ticket (twg) that links to the PR. Make it only when the mob approves.
+12. Delete the session note `.mob-session.md` and any scratch files.
+13. Give the driver the commands:
     1. `mob done` (changes are staged, not committed)
     2. `git commit` (add a `Co-authored-by:` line for each mob member, if the team uses them)
     3. `git push`
     4. `gh pr create` with the PR description
-12. The driver runs each command, or approves it.
+14. The driver runs each command, or approves it.
 
 ## PR description layout
 

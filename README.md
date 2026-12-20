@@ -22,7 +22,7 @@ AI makes code cheap. Shared understanding is now the bottleneck. These skills ke
 - **Merge fast, polish later.** The PR records the session. Polish goes to small follow-up PRs, reviewed by the mob.
 - **Built to the design.** Figma, or screenshots if no Figma tool. Design review and a walkthrough with real screenshots.
 - **No doc pile-up.** One temporary session note, deleted at `mob-done`. The audit flags new doc files.
-- **Instructions improve as you go.** Repeated corrections become one-line rules.
+- **Rules move from prose to tooling.** A repeated correction becomes a lint rule when a code pattern can show it, otherwise one line in the instructions file. The instructions file gets shorter over time.
 
 ## Light flow (start here)
 
@@ -68,6 +68,7 @@ After merge: `refine-mobbed-work` lets one developer polish an area in a small f
 Hard rules belong in your repo's tooling, for every PR, not only mob sessions. These skills defer to that tooling and do not replace it.
 
 - **Format and lint** in pre-commit and CI. Include import boundary rules in a monorepo.
+- **Custom rules** with a cross-language rule tool, for example [ast-grep](https://ast-grep.github.io). The skills propose new rules from repeated corrections.
 - **Typecheck and tests** in CI. A lint rule that blocks skipped tests.
 - **PR size check.** Warn over the budget. Use a label for agreed exceptions.
 - **Pact.** Consumer tests in CI. Provider verification as a required check. `can-i-deploy` when you have a broker.

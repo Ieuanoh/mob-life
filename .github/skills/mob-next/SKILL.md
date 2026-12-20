@@ -7,7 +7,7 @@ description: Hand over to the next driver in a mob.sh session. Use when the time
 
 ## Steps
 
-1. Run the fast checks for the changed area: tests, lint, typecheck.
+1. Run the fast checks for the changed area: tests, lint, typecheck, and the repo's rule checks (for example `ast-grep scan`).
 2. Report the result in one line. A failure is OK during work. Record it.
 3. Check the size: changed lines against the `Size budget` in the session note. Report in one line. Example: `Size: 230/400`.
 4. Size more than 80% of the budget: propose to finish the slice at the next green point and start a new slice.
