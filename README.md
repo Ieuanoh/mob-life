@@ -4,6 +4,8 @@ Terse XP-style mobbing skills for agent-assisted teams.
 
 AI makes code cheap. Shared understanding is now the bottleneck. These skills keep the team in control of intent, and make sure the team can explain what it ships.
 
+**The intent: go fast with AI, without losing the team's understanding. Every change is small, owned by the team, and understood well enough to change, support and explain.**
+
 ## Principles
 
 - **Code is the documentation.** Names explain intent. Tests describe behaviour. Comments explain only "why". No doc files: the PR keeps the "why" of each change.
