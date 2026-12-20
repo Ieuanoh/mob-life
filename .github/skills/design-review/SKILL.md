@@ -22,7 +22,7 @@ description: Compare the built UI with the agreed design before the designer see
    - Screen sizes
    - Accessibility: semantic elements, labels, focus order, keyboard, contrast
 5. For each difference, the mob decides: fix now, ask the designer, or make a ticket.
-6. Write a summary for the designer. Add the URL or screenshots.
+6. After the fixes, run the `walkthrough` skill. Send it to the designer. If there is no time, send a 3-line summary with screenshots.
 7. Record the result in the session note.
 
 ## Rules
