@@ -50,6 +50,7 @@ The mob owns the goal. You get the context and show it. You do not decide.
 - Default: 400 changed lines per PR. If the agent instructions file sets a budget, use it.
 - Count added and removed lines. Do not count lockfiles, generated files, snapshots or pact files.
 - Each slice must fit the budget and merge within one day.
+- The budget is a baseline, not a perfect measure. It keeps changes small enough to review. The mob can agree to go over it. Record the reason in the PR.
 - A slice is too big? Split it. Examples: contract and mocks first, one UI state at a time, backend behind the flag.
 
 ## Branch name

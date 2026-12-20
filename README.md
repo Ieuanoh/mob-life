@@ -9,6 +9,8 @@ AI makes code cheap. Shared understanding is now the bottleneck. These skills ke
 - **Code is the documentation.** Names explain intent. Tests describe behaviour. Comments explain only "why". No doc files: the PR keeps the "why" of each change.
 - **Small, mergeable PRs.** One slice, one PR, merged within a day. Size budget: 400 changed lines by default (set your own in the agent instructions file). Unfinished journeys merge behind a flag.
 
+> Line count is an arbitrary measure. It is not a perfect test of a good PR. It only sets a baseline so changes stay small enough to review and understand. The mob can agree to go over it when a split makes no sense.
+
 ## What this helps with
 
 - **The team owns the goal.** The agent gets context and asks. It does not decide.

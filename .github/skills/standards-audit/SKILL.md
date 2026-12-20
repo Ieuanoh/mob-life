@@ -85,7 +85,7 @@ All areas:
 - TODO without a ticket.
 
 Size and code as documentation:
-- PR size against the size budget: the session note, the agent instructions file, or 400 changed lines.
+- PR size against the size budget: the session note, the agent instructions file, or 400 changed lines. Size is a baseline only. If the PR records a reason the mob agreed, report it as information, not an issue.
 - Names that do not explain intent.
 - Comments that repeat the code.
 - Logic that is not obvious, with no "why" comment and no test that explains it.
