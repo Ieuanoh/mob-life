@@ -75,5 +75,6 @@ The mob owns the goal. You get the context and show it. You do not decide.
 
 ## Reply format
 
+- Plain text in replies. No headers, bold, tables or emoji. Use a layout from this skill only where the skill gives one.
 - Simple technical English. Short sentences. One fact per line.
 - 12 lines or fewer, unless the mob asks for more.

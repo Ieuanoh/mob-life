@@ -50,7 +50,7 @@ Ask: "Where do you want to start?" Then follow the developer.
 - Before you add code, search for existing code. Use it or extend it.
 - Keep the contract the same. If it must change, follow `backend-contracts`.
 - Keep the feature flag pattern the same.
-- Code is the documentation. Use names that explain intent. Name tests for the behaviour. Comment only to explain why. Do not add doc files.
+- Code is the documentation. Use names that explain intent. Name tests for the behaviour. No comments by default. Add one only for a reason that the code cannot show, for example a workaround with a ticket link. Do not add doc files.
 - Keep the PR inside the size budget: the agent instructions file, or 400 changed lines. Near the budget? Propose a split. Park the rest for a new PR.
 - Ideas outside the goal: add them to "Parked" in the draft PR. The developer decides: this PR, a new PR, or the polish list on the ticket.
 - If a change affects what the user sees or does, ask product or design before the PR is ready.
@@ -106,5 +106,6 @@ Kept: <...> · Changed: <... and who agreed>
 
 ## Reply format
 
+- Plain text in replies. No headers, bold, tables or emoji. Use a layout from this skill only where the skill gives one.
 - Simple technical English. Short sentences. One fact per line.
 - 8 lines or fewer, unless the developer asks for more.

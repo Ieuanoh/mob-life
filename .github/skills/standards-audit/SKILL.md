@@ -87,15 +87,15 @@ All areas:
 Size and code as documentation:
 - PR size against the size budget: the session note, the agent instructions file, or 400 changed lines. Size is a baseline only. If the PR records a reason the mob agreed, report it as information, not an issue.
 - Names that do not explain intent.
-- Comments that repeat the code.
-- Logic that is not obvious, with no "why" comment and no test that explains it.
+- Comments. Each comment needs a reason that the code cannot show. Fix the rest: clearer names, a smaller function, or a test.
+- Logic that is not obvious. Fix it in the code first. A comment is the last option.
 - New doc files. Move the content to code, tests or the PR description.
 
 ## 6. Prioritise
 
 - P1, fix before merge: tool failures, security issues, duplicate code, contract mismatch, missing or skipped tests, PR more than 2x the size budget.
-- P2, fix soon: different pattern, wrong location, naming, PR over the size budget, new doc files.
-- P3, optional: comments that repeat the code, small items that no tool or standard covers.
+- P2, fix soon: different pattern, wrong location, naming, PR over the size budget, new doc files, comments with no reason.
+- P3, optional: small items that no tool or standard covers.
 
 ## Rules
 
@@ -109,6 +109,7 @@ Size and code as documentation:
 Be terse. The mob reads this on a call.
 
 - No introduction. No summary paragraph. No explanations.
+- Plain text in replies. No headers, bold, tables or emoji. Use a layout from this skill only where the skill gives one.
 - Give the reason only if the mob asks.
 - One line for each finding. Maximum 15 words, not counting paths.
 - Use short paths: package and file, not the full path.
