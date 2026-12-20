@@ -39,7 +39,7 @@ After merge: `refine-mobbed-work` lets one developer polish an area in a small f
 | `backend-contracts` | Provider verification as the failing test. Real data. |
 | `standards-audit` | Repo standards, reuse, patterns. P1 to P3. |
 | `mob-done` | Grill, audit, learnings. PR with session record and polish list. |
-| `refine-mobbed-work` | One developer polishes one area. Mob decisions stand. Mob member reviews. |
+| `refine-mobbed-work` | Load mob context. One developer polishes at their own pace. Draft PR tracks progress. Mob member reviews. |
 
 ## Use
 
