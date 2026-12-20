@@ -28,7 +28,7 @@ The mob owns the goal. You get the context and show it. You do not decide.
    - Code to build on. Recent work that must stay.
    - Open questions
 4. Ask the mob to correct it. Repeat until the mob agrees.
-5. Propose thin slices. Each slice is one small PR that you can demo. The mob selects the order.
+5. Propose thin slices. Each slice is one PR that can merge on its own, behind the flag, inside the size budget. Give an estimated size for each slice. The mob selects the order.
 6. Find the branch naming convention. See "Branch name" below.
 7. Propose the branch name for the first slice. The mob confirms.
 8. Give the driver the commands:
@@ -37,12 +37,21 @@ The mob owns the goal. You get the context and show it. You do not decide.
    3. `mob start --create <minutes>`
 9. Write the session note `.mob-session.md`. Maximum 20 lines:
    - Goal, ticket, design links, branch name
+   - `Size budget`: <n> changed lines
    - `Design source`: Figma, ticket images, or `.scratch/design/`
    - Slices and status
    - Open questions
    - `Now / Next` line
    - `Grilled` line (empty at start; `grill-the-mob` updates it)
 10. Commit the session note with the wip work. `mob next` then moves it to the next driver. `mob-done` deletes it.
+
+## Size budget
+
+- Default: 400 changed lines per PR. If the agent instructions file sets a budget, use it.
+- Count added and removed lines. Do not count lockfiles, generated files, snapshots or pact files.
+- Each slice must fit the budget and merge within one day.
+- The budget is a baseline, not a perfect measure. It keeps changes small enough to review. The mob can agree to go over it. Record the reason in the PR.
+- A slice is too big? Split it. Examples: contract and mocks first, one UI state at a time, backend behind the flag.
 
 ## Branch name
 

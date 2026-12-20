@@ -40,8 +40,8 @@ The mob owns frontend and backend. The contract from `journey-contracts` is the 
 
 ## 5. Merge and deploy
 
-- Preferred: one PR for the full slice: contract, UI, provider. Merge when provider verification passes.
-- Alternative: if the backend work is much larger, use two PRs:
+- Preferred: one PR for the full slice: contract, UI, provider. Only if it fits the size budget. Merge when provider verification passes.
+- Alternative: if the slice does not fit the budget, use two PRs:
   1. Consumer PR: pact is pending, flag is off.
   2. Provider PR: next, same day or the day after. Verification passes.
 - Deploy order: provider first, or provider and frontend together. Then turn on the flag.
@@ -50,6 +50,8 @@ The mob owns frontend and backend. The contract from `journey-contracts` is the 
 
 ## Rules
 
+- Code is the documentation. Use names that explain intent. Name tests for the behaviour. Comment only to explain why. Do not add doc files.
+- Diff passes the size budget? Stop at the next green point. Propose a split.
 - Main is always green. Do not merge a failing test.
 - Never skip or delete Pact tests.
 - "Pending" is not "failing". Use pending only with the flag off and the provider PR next.
