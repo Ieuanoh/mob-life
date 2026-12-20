@@ -1,0 +1,44 @@
+---
+name: mob-start
+description: Start a mob session or a new slice. Get context from Jira, GitHub, Figma and the code. Agree the goal and slices with the mob. Use when the mob says "start" or "kick off".
+---
+
+# Mob start
+
+The mob owns the goal. You get the context and show it. You do not decide.
+
+## Steps
+
+1. Ask the driver for the ticket key and the goal in one sentence. Do not continue without them.
+2. Get the context. Read only. Do not change anything.
+   - Jira (twg skill): description, acceptance criteria, design links, linked tickets, comments. If you do not know a command, use `twg help`.
+   - GitHub (gh): PRs for this ticket. Use `gh pr list --search "<KEY>" --state all`. If a PR has a "Next slices" section, read it.
+   - Figma (if available): open the linked frames. List the screens and states.
+   - Code: find where the feature is now. Find recent merged work in that area. Find one good example to copy.
+3. Show the context in 12 lines or fewer:
+   - Goal (the mob's words)
+   - Acceptance criteria
+   - Design links
+   - API calls and contracts
+   - Code to build on. Recent work that must stay.
+   - Open questions
+4. Ask the mob to correct it. Repeat until the mob agrees.
+5. Propose thin slices. Each slice is one small PR that you can demo. The mob selects the order.
+6. Write the session note `.mob-session.md`. Maximum 20 lines:
+   - Goal, ticket, design links
+   - Slices and status
+   - Open questions
+   - `Now / Next` line
+   - `Grilled` line (empty at start; `grill-the-mob` updates it)
+7. Commit the session note with the wip work. `mob next` then moves it to the next driver. `mob-done` deletes it.
+
+## Rules
+
+- Do not write feature code.
+- Do not make up acceptance criteria. Put gaps in "Open questions".
+- If you cannot get some context, say so in one line. Do not guess.
+
+## Reply format
+
+- Simple technical English. Short sentences. One fact per line.
+- 12 lines or fewer, unless the mob asks for more.
