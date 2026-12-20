@@ -9,8 +9,10 @@ description: Compare the built UI with the agreed design before the designer see
 
 1. Get the design link from the session note `.mob-session.md`.
 2. Get the design for each state:
-   - Figma (if available): get the screenshot and variables.
-   - No Figma: ask the driver for screenshots.
+   - Figma tool: get the screenshot and variables.
+   - No Figma tool: use the `Design source` in the session note (ticket images or `.scratch/design/`).
+   - State not in the design source: ask the driver or the designer for a screenshot.
+   - Screenshots only: spacing and colour checks are approximate. Mark them "inferred".
 3. Get the built UI for each state:
    - Browser or Playwright tool (if available): take screenshots.
    - No tool: ask the driver to open each state.

@@ -9,7 +9,7 @@ AI makes code cheap. Shared understanding is now the bottleneck. These skills ke
 - **The team owns the goal.** The agent gets context and asks. It does not decide.
 - **The team understands the code.** `grill-the-mob` questions the mob on what it built. Gaps become code fixes, not homework.
 - **Small, reviewable changes.** Thin slices, one PR each. Main stays green.
-- **Built to the design.** Figma-first, design review and a walkthrough with real screenshots.
+- **Built to the design.** Figma, or screenshots if no Figma tool. Design review and a walkthrough with real screenshots.
 - **No doc pile-up.** One temporary session note. The PR keeps the "why".
 - **Instructions improve as you go.** Repeated corrections become one-line rules.
 
