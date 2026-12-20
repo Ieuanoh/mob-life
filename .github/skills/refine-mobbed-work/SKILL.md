@@ -47,6 +47,7 @@ Ask: "Where do you want to start?" Then follow the developer.
 - A plan is optional. Make one only if the developer asks.
 - The developer can try ideas and experiments.
 - Keep the tests green before each commit.
+- A test in the area copies the implementation? Rewrite it to test behaviour. If a behaviour test already covers it, delete it.
 - Before you add code, search for existing code. Use it or extend it.
 - Keep the contract the same. If it must change, follow `backend-contracts`.
 - Keep the feature flag pattern the same.

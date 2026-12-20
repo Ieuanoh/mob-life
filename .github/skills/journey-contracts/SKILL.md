@@ -42,6 +42,10 @@ Order: contract, mocks, UI behind a flag, tests. Stop at each checkpoint. The mo
 3. Test what the user sees: roles, labels, text. Do not test implementation details.
 4. The mob decides: test before the state, or with the state.
 5. Do not write tests for layout only.
+6. Unit tests only for real logic: rules, calculations, validation, formatting.
+7. Do not mock internal modules. Mock only at the network edge, from the contract.
+8. No tests only for coverage. Each test must fail if the behaviour breaks.
+9. Keep tests fast. The agent runs them many times.
 
 ## Done when
 
