@@ -79,6 +79,11 @@ TEST:
 - Same structure and naming as existing tests.
 - No skipped tests.
 - Pact tests for each new API call. Mocks come from the contract.
+- Tests that copy the implementation: mocks of internal modules, checks of internal calls.
+- Tests that cannot fail: no real assertion, or the assertion only checks a mock.
+- Unit tests for code with no logic.
+- Slow or unstable tests: real time, sleep, random data without a fixed seed.
+- Money, permissions or data integrity changed with no test.
 
 All areas:
 - Dead code and commented-out code.
@@ -93,8 +98,8 @@ Size and code as documentation:
 
 ## 6. Prioritise
 
-- P1, fix before merge: tool failures, security issues, duplicate code, contract mismatch, missing or skipped tests, PR more than 2x the size budget.
-- P2, fix soon: different pattern, wrong location, naming, PR over the size budget, new doc files, comments with no reason.
+- P1, fix before merge: tool failures, security issues, duplicate code, contract mismatch, missing or skipped tests, tests that cannot fail, money, permissions or data integrity with no test, PR more than 2x the size budget.
+- P2, fix soon: different pattern, wrong location, naming, PR over the size budget, new doc files, comments with no reason, tests that copy the implementation, slow or unstable tests.
 - P3, optional: small items that no tool or standard covers.
 
 ## Rules

@@ -22,6 +22,15 @@ The mob owns frontend and backend. The contract from `journey-contracts` is the 
 5. Run provider verification after each change.
 6. Continue until all interactions pass.
 
+## Tests
+
+- Contract: provider verification for each interaction.
+- Integration: real database in a container, if the repo has the setup. Do not mock the database layer.
+- Unit: domain logic only. Rules, calculations, validation, permissions.
+- Do not test how the code works. Test what it does.
+- No tests only for coverage. Each test must fail if the behaviour breaks.
+- Money, permissions, data integrity: full tests before merge. Do not rely on fix forward.
+
 ## 3. Contract changes
 
 1. If the backend needs a different contract, stop.

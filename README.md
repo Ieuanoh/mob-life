@@ -9,6 +9,7 @@ AI makes code cheap. Shared understanding is now the bottleneck. These skills ke
 ## Principles
 
 - **Code is the documentation.** Names explain intent. Tests describe behaviour. Comments close to zero: only for a reason the code cannot show. No doc files: the PR keeps the "why" of each change.
+- **Tests check behaviour, fast.** Test what the code does, not how. Contracts and integration tests at the boundaries. Unit tests for real logic only. No coverage-only tests. Money, permissions and data get full tests before merge.
 - **Clean, terse output.** Agent replies are plain text, short lines, no markdown decoration. Less to read, fewer tokens.
 - **Small, mergeable PRs.** One slice, one PR, merged within a day. Size budget: 400 changed lines by default (set your own in the agent instructions file). Unfinished journeys merge behind a flag.
 
@@ -69,6 +70,7 @@ Hard rules belong in your repo's tooling, for every PR, not only mob sessions. T
 
 - **Format and lint** in pre-commit and CI. Include import boundary rules in a monorepo.
 - **Typecheck and tests** in CI. A lint rule that blocks skipped tests.
+- **Test health.** A CI time budget. Flaky tests fixed or removed fast. Mutation testing on critical modules (optional).
 - **PR size check.** Warn over the budget. Use a label for agreed exceptions.
 - **Pact.** Consumer tests in CI. Provider verification as a required check. `can-i-deploy` when you have a broker.
 - **Branch protection.** Required checks, a required review, no direct push to main.
