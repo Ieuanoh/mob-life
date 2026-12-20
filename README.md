@@ -23,7 +23,19 @@ AI makes code cheap. Shared understanding is now the bottleneck. These skills ke
 - **No doc pile-up.** One temporary session note, deleted at `mob-done`. The audit flags new doc files.
 - **Instructions improve as you go.** Repeated corrections become one-line rules.
 
-## Flow
+## Light flow (start here)
+
+```
+mob-start → build → grill-the-mob → mob-done
+```
+
+- `mob-next` at each handover.
+- Build with `journey-contracts`, `backend-contracts`, or both.
+- `mob-done` runs `standards-audit`.
+
+Add the other skills only when you need them.
+
+## Full flow
 
 ```
 mob-start → journey-contracts → grill-the-mob (short) → design-review → walkthrough
@@ -49,6 +61,17 @@ After merge: `refine-mobbed-work` lets one developer polish an area in a small f
 | `standards-audit` | Repo standards, reuse, patterns. P1 to P3. |
 | `mob-done` | Grill, audit, learnings. PR with session record and polish list. |
 | `refine-mobbed-work` | Load mob context. One developer polishes at their own pace. Draft PR tracks progress. Mob member reviews. |
+
+## What your repo should enforce
+
+Hard rules belong in your repo's tooling, for every PR, not only mob sessions. These skills defer to that tooling and do not replace it.
+
+- **Format and lint** in pre-commit and CI. Include import boundary rules in a monorepo.
+- **Typecheck and tests** in CI. A lint rule that blocks skipped tests.
+- **PR size check.** Warn over the budget. Use a label for agreed exceptions.
+- **Pact.** Consumer tests in CI. Provider verification as a required check. `can-i-deploy` when you have a broker.
+- **Branch protection.** Required checks, a required review, no direct push to main.
+- **Agent hooks (optional).** Ask before `git push` and PR create. Copilot: `.github/hooks/`. Claude Code: `.claude/settings.json`.
 
 ## Use
 
