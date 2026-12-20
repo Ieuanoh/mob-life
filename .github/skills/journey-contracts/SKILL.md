@@ -9,7 +9,7 @@ Order: contract, mocks, UI behind a flag, tests. Stop at each checkpoint. The mo
 
 ## 1. Contract (checkpoint)
 
-1. Read the design (Figma if available) and the acceptance criteria.
+1. Read the design (see `Design source` in the session note) and the acceptance criteria.
 2. List the data that each state shows.
 3. List the API calls: method, path, request, response, errors.
 4. Find existing contracts, endpoints and API specs. Use the same names and shapes.
@@ -28,9 +28,12 @@ Order: contract, mocks, UI behind a flag, tests. Stop at each checkpoint. The mo
 3. Build one design state at a time.
 4. Use the design system components and tokens. Ask before you make a new component.
 5. Before you add a function, hook, type or component, search the repo for one that already exists. Use it or extend it.
-6. Figma (if available): read the layout, variables and mapped components for each state.
-7. Figma can generate code. Use it as a reference only. Do not paste it. Build with the repo's components and tokens.
-8. After each state, stop. Show the mob a local URL or screenshot.
+6. Read each state from the design source:
+   - Figma tool: read the layout, variables and mapped components.
+   - Screenshots only: find the matching design system components and the nearest tokens. Show the list to the mob before you build. Mark values that you cannot confirm "inferred".
+7. If a state has no design, stop. Ask the designer. Do not invent it.
+8. Figma can generate code. Use it as a reference only. Do not paste it. Build with the repo's components and tokens.
+9. After each state, stop. Show the mob a local URL or screenshot.
 
 ## 4. Tests
 
