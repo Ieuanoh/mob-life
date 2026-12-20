@@ -9,6 +9,7 @@ AI makes code cheap. Shared understanding is now the bottleneck. These skills ke
 - **The team owns the goal.** The agent gets context and asks. It does not decide.
 - **The team understands the code.** `grill-the-mob` questions the mob on what it built. Gaps become code fixes, not homework.
 - **Small, reviewable changes.** Thin slices, one PR each. Main stays green.
+- **Merge fast, polish later.** The PR records the session. Polish goes to small follow-up PRs, reviewed by the mob.
 - **Built to the design.** Figma, or screenshots if no Figma tool. Design review and a walkthrough with real screenshots.
 - **No doc pile-up.** One temporary session note. The PR keeps the "why".
 - **Instructions improve as you go.** Repeated corrections become one-line rules.
@@ -19,6 +20,8 @@ AI makes code cheap. Shared understanding is now the bottleneck. These skills ke
 mob-start → journey-contracts → grill-the-mob (short) → design-review → walkthrough
 → product-review → backend-contracts → grill-the-mob (full) → mob-done
 ```
+
+After merge: `refine-mobbed-work` lets one developer polish an area in a small follow-up PR.
 
 `mob-next` at each handover. `mob-done` runs `standards-audit`.
 
@@ -35,7 +38,8 @@ mob-start → journey-contracts → grill-the-mob (short) → design-review → 
 | `product-review` | Check criteria and scope. Record decisions. |
 | `backend-contracts` | Provider verification as the failing test. Real data. |
 | `standards-audit` | Repo standards, reuse, patterns. P1 to P3. |
-| `mob-done` | Grill, audit, learnings, PR description. |
+| `mob-done` | Grill, audit, learnings. PR with session record and polish list. |
+| `refine-mobbed-work` | Load mob context. One developer polishes at their own pace. Draft PR tracks progress. Mob member reviews. |
 
 ## Use
 

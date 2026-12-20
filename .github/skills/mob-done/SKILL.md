@@ -1,9 +1,11 @@
 ---
 name: mob-done
-description: Finish a slice or mob session. Run final checks, update the agent instructions, write the PR description, then run mob done. Use when the mob says "wrap up", "done" or "finish".
+description: Finish a slice or mob session. Run final checks, update the agent instructions, write the PR description with a short session record and polish list, then run mob done. Use when the mob says "wrap up", "done" or "finish".
 ---
 
 # Mob done
+
+Merge fast. Polish later, in small follow-up PRs. Do not block the merge for polish.
 
 ## Before you start
 
@@ -13,35 +15,67 @@ description: Finish a slice or mob session. Run final checks, update the agent i
 ## Steps
 
 1. Run the `standards-audit` skill on this branch.
-2. Fix all P1 issues. The mob decides on P2 and P3.
+2. Fix all P1 issues. P2 and P3: the mob decides. Fix now, or put them in the polish list.
 3. Ask: "What did we correct the agent on more than once?"
 4. Propose changes to the agent instructions file:
    - Maximum 3 new lines. One line each.
    - Lines that are now wrong. Remove them.
 5. Change the file only when the mob approves. Keep it short: fewer than 60 lines.
-6. Write the PR description from the session note and the diff:
-   - What and why. Link the ticket and the design.
-   - Scope. What is not included.
-   - Flag name. How to turn it on.
-   - Tests: states and contracts.
-   - Design review and product review results.
-   - Decisions from `grill-the-mob`, with reasons.
-   - Deploy order.
-   - Risks.
-   - Next slices. The next `mob-start` reads this section.
-7. Delete the session note `.mob-session.md` and any scratch files.
-8. Give the driver the commands:
-   1. `mob done` (changes are staged, not committed)
-   2. `git commit` (add a `Co-authored-by:` line for each mob member, if the team uses them)
-   3. `git push`
-   4. `gh pr create` with the PR description
-9. The driver runs each command, or approves it.
+6. Ask: "Which areas need more polish? Who wants each one?" An owner is optional.
+7. Write the PR description. Use the layout below.
+8. If the polish list is not empty, propose one follow-up ticket (twg) that links to the PR. Make it only when the mob approves.
+9. Delete the session note `.mob-session.md` and any scratch files.
+10. Give the driver the commands:
+    1. `mob done` (changes are staged, not committed)
+    2. `git commit` (add a `Co-authored-by:` line for each mob member, if the team uses them)
+    3. `git push`
+    4. `gh pr create` with the PR description
+11. The driver runs each command, or approves it.
+
+## PR description layout
+
+The PR is the record of the session. Keep each item to one line where possible.
+
+```
+## What and why
+<ticket link> · <design link>
+<1 to 2 lines>
+
+## Scope
+In: <...> · Not in: <...>
+Flag: <name> · how to turn it on
+
+## Tests
+<states, contracts>
+
+## Reviews
+Design: <result> · Product: <result>
+
+## Deploy order
+<...>
+
+## Risks
+- <...>
+
+## Session record
+Decisions:
+- <decision> · <reason>
+Grilled: <topics understood> · Gaps fixed: <n>
+
+## Polish
+- <area> · <what to improve> · <why> · owner: <name or open>
+
+## Next slices
+- <slice>
+```
+
+`refine-mobbed-work` reads "Session record" and "Polish". The next `mob-start` reads "Next slices".
 
 ## Rules
 
 - Do not push or open a PR without approval.
+- Do not write session records as files in the repo. The PR is the record.
 
 ## Reply format
 
 - Simple technical English. Short sentences. One fact per line.
-- PR description: short. One line for each item where possible.
