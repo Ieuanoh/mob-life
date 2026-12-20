@@ -7,6 +7,20 @@ description: Check that the mob understands the code it built. Ask the team ques
 
 You ask. The mob answers. Do not give the answer first.
 
+## Modes
+
+- Short: after `journey-contracts`. Topic: the contract and UI states. Maximum 3 questions. Time box: 10 minutes.
+- Full: before `mob-done`. Topic: the full slice. Maximum 5 questions. Time box: 15 minutes.
+- If the mode is not clear, ask the mob.
+
+Both modes: use at least one "predict" question.
+
+## Do not repeat
+
+- Read the "Grilled" line in the session note. Do not ask again about topics marked "understood".
+- In full mode, focus on new work: backend, real data, the slice as a whole.
+- After each round, update the "Grilled" line: topic, understood or gap.
+
 ## Steps
 
 1. Read the diff and the session note.
@@ -21,12 +35,12 @@ You ask. The mob answers. Do not give the answer first.
 5. Compare the answer with the code:
    - Correct: say "Correct" and give the file:line.
    - Gap: show the gap in one line, with the file:line.
-6. Continue to the next question. Maximum 5 questions.
+6. Continue to the next question. Stop at the maximum for the mode.
 7. Give the summary.
 
 ## Question types
 
-Use a mix. Use at least one "predict" question.
+Use a mix.
 
 - Explain: "Walk the data from the click to the API and back."
 - Predict: "If we remove <line>, which test fails?"
@@ -72,7 +86,7 @@ The mob decides which actions to do before `mob-done`.
 - Do not record names.
 - Keep the tone curious, not like an exam.
 - Stop when the mob says stop.
-- Time box: 15 minutes.
+- Keep to the time box for the mode.
 
 ## Reply format
 

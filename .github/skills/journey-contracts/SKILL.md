@@ -48,6 +48,10 @@ Order: contract, mocks, UI behind a flag, tests. Stop at each checkpoint. The mo
 - The flag is off by default.
 - All tests pass.
 
+## Next
+
+- Suggest a short `grill-the-mob`: contract and UI states. The mob can say no.
+
 ## Rules
 
 - Never skip Pact tests.

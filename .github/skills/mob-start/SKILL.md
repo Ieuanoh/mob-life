@@ -29,6 +29,7 @@ The mob owns the goal. You get the context and show it. You do not decide.
    - Slices and status
    - Open questions
    - `Now / Next` line
+   - `Grilled` line (empty at start; `grill-the-mob` updates it)
 7. Commit the session note with the wip work. `mob next` then moves it to the next driver. `mob-done` deletes it.
 
 ## Rules
